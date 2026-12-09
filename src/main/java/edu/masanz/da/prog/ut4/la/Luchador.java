@@ -100,8 +100,8 @@ public class Luchador implements Imprimible
     public void atacar(Luchador enemigo)
     {
         // TODO Ejercicio 3.3
-        int dañoRecibido = Arma.calcularDano();
-        enemigo.puntosVida -= calcular
+//        int dañoRecibido = Arma.calcularDano();
+//        enemigo.puntosVida -= calcular
     }
 
     /**
@@ -141,6 +141,7 @@ public class Luchador implements Imprimible
     public void mostrarEstado()
     {
         // TODO Ejercicio 3.5
+//        System.out.println();
     }
 
     /**
